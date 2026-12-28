@@ -32,12 +32,13 @@
     "require": {
         "ext-pdo": "*",
         "ext-pdo_oci": "*",
-        "php": "8.1 - 8.5",
+        "php": "8.1 - 8.6",
         "yiisoft/db": "^2.0"
     },
     "require-dev": {
         "bamarni/composer-bin-plugin": "^1.8.3",
         "friendsofphp/php-cs-fixer": "^3.89.1",
+        "phpstan/phpstan": "^2.4",
         "phpunit/phpunit": "^10.5.45",
         "rector/rector": "^2.0.10",
         "shipmonk/composer-dependency-analyser": "^1.8.4",
@@ -79,6 +80,7 @@
     "prefer-stable": true,
     "scripts": {
         "dependency-analyser": "composer-dependency-analyser",
+        "phpstan": "phpstan",
         "test": "phpunit --testdox --no-interaction",
         "test-watch": "phpunit-watcher watch"
     }
